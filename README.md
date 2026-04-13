@@ -74,3 +74,21 @@ new adons
 7. fix texts to be affected when switching themes
 8. on the admin make a page to show logs of all visitors to the application
 9. i need to be able to add custom brand when addind a car
+
+
+
+<!-- for the media upload on infinity free -->
+2. The "Hard" Fix: Create a Manual Folder
+Since symbolic links don't work well on InfinityFree, you have to move the actual files:
+
+Go to your File Manager.
+
+Find the folder storage/app/public/cars.
+
+Move that cars folder (and all images inside) into a new folder named storage located in your root directory (where your index.php is now).
+
+Your structure should look like this:
+
+htdocs/index.php
+
+htdocs/storage/cars/image.jpg
